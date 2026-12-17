@@ -101,7 +101,11 @@ I'm Shreyas Kalyani, a technology enthusiast and developer focused on **cybersec
 
 <div align="center">
 
-<img src="https://github.com/Shreyaskalyani/Shreyaskalyani/blob/main/acrade-contributions.svg" width="100%" alt="GitHub contribution arcade"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shreyaskalyani/ShreyasKalyani/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shreyaskalyani/ShreyasKalyani/output/pacman-contribution-graph.svg">
+  <img alt="Live Pac-Man GitHub contribution graph" src="https://raw.githubusercontent.com/Shreyaskalyani/ShreyasKalyani/output/pacman-contribution-graph.svg" width="100%">
+</picture>
 
 </div>
 
