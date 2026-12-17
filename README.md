@@ -90,7 +90,7 @@ I'm Shreyas Kalyani, a technology enthusiast and developer focused on **cybersec
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Shreyaskalyani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2D1&icon_color=00C2D1&include_all_commits=true" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Shreyaskalyani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2D1&icon_color=00C2D1" alt="GitHub statistics"/>
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyaskalyani&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2D1" alt="Top languages"/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=Shreyaskalyani&theme=tokyonight&hide_border=true&background=0D1117&ring=00C2D1&fire=00C2D1&currStreakLabel=00C2D1" alt="GitHub contribution streak"/>
