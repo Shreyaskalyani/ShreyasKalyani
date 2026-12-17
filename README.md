@@ -1,144 +1,122 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:2c5f7c&height=200&section=header&text=Shreyas%20Kalyani&fontColor=ffffff&fontSize=42&fontAlignY=40&desc=Cybersecurity%20Researcher%20%7C%20Penetration%20Tester&descAlignY=60&descAlign=50" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,45:123B5D,100:00C2D1&height=230&section=header&text=SHREYAS%20KALYANI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20Engineering%20%7C%20Software%20Development&descSize=15&descAlignY=59&descColor=C7F4F5" width="100%" alt="Shreyas Kalyani profile banner"/>
+
+<p>
+  <a href="https://shreyaskalyaniprofile.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-00C2D1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/shreyas-kalyani-cybersecurity"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:shreyaskalyani53@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=Shreyaskalyani&label=PROFILE%20VIEWS&color=00C2D1&style=flat-square" alt="Profile views"/>
 
 </div>
 
-<p align="center">
-  <a href="https://shreyaskalyaniprofile.netlify.app"><img src="https://img.shields.io/badge/Portfolio-2C5F7C?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/shreyas-kalyani-cybersecurity"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:shreyaskalyani53@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HackerOne-Researcher-000000?style=flat-square&logo=hackerone&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bugcrowd-Researcher-F26822?style=flat-square&logo=bugcrowd&logoColor=white" />
-  <img src="https://img.shields.io/badge/Based%20in-Karnataka%2C%20India-2C5F7C?style=flat-square" />
-</p>
+## About Me
 
-<br>
+I'm Shreyas Kalyani, a technology enthusiast and developer focused on **cybersecurity, AI-assisted tooling, and software development**. I enjoy understanding how systems work, building practical tools, and learning by experimenting.
 
-## About
+- 🔐 Exploring web application security, penetration testing, and vulnerability research.
+- 🤖 Building and experimenting with AI-assisted tools, local LLMs, and coding agents.
+- ⚙️ Interested in automation, systems programming, and operating-system development.
+- 🧪 Learning through hands-on projects, security labs, and continuous experimentation.
 
-I'm a cybersecurity professional specializing in web application security, penetration testing, and vulnerability research. My work spans the OWASP Top 10 (XSS, SQLi, SSRF, CSRF, CORS, IDOR), offensive security testing with tools like Burp Suite and Metasploit, and building automated tools to speed up vulnerability discovery.
+> **Build. Break. Learn. Improve.**
 
-I'm Certified Ethical Hacker (CEH) and a Certified Penetration Tester, and I stay sharp through bug bounty programs (HackerOne, Bugcrowd) and CTF platforms (TryHackMe, HackTheBox).
+## Focus Areas
 
-**Currently focused on:** building AI-assisted security tooling and expanding into red team operations.
+| Area | Interests |
+|---|---|
+| Cybersecurity | Web security, vulnerability assessment, penetration testing, OWASP Top 10 |
+| AI & Automation | AI agents, local LLMs, AI-assisted security tooling, workflow automation |
+| Development | Python, Bash, Git, software tooling |
+| Systems | Linux, low-level concepts, experimental OS development |
 
-<br>
+## Tech Stack & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,bash,linux,git&theme=dark" alt="Python, Bash, Linux and Git"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit"/>
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+<img src="https://img.shields.io/badge/OWASP%20ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
+<img src="https://img.shields.io/badge/SQLmap-4B0082?style=for-the-badge" alt="SQLmap"/>
+<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+
+</div>
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Shreyaskalyani/XSS-Hunter">🔍 XSS-Hunter</a></h3>
+      <p>AI-assisted XSS vulnerability scanner using a multi-agent approach to assess reflected, stored, and DOM-based XSS.</p>
+      <p><code>Python</code> <code>AI Agents</code> <code>Web Security</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Shreyaskalyani/SQLProbe">🛡️ SQLProbe</a></h3>
+      <p>SQL injection assessment tool with parameter discovery, WAF detection, and header and cookie testing.</p>
+      <p><code>Python</code> <code>Automation</code> <code>Security Testing</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Shreyaskalyani/Website-Profile">🌐 Website-Profile</a></h3>
+      <p>Personal portfolio website presenting my work and development journey.</p>
+      <p><code>TypeScript</code> <code>Web Development</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI & Systems Experiments</h3>
+      <p>Exploring local AI assistants, coding-agent workflows, automation, and experimental operating-system concepts.</p>
+      <p><code>Local AI</code> <code>Automation</code> <code>Systems</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Certifications
 
-<div align="center">
+- **Certified Ethical Hacker (CEH)**
+- **Certified Penetration Tester** — WsCubeTech
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-**Certified Ethical Hacker (CEH)**
-Registration No. WS/2024/1/15043
-
-</td>
-<td align="center" width="50%">
-
-**Certified Penetration Tester**
-WsCubeTech · Registration No. WS/2025/1/35197
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br>
-
-## Skills & Tools
+## GitHub Statistics
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,bash,linux,git&theme=light" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Shreyaskalyani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2D1&icon_color=00C2D1&include_all_commits=true" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyaskalyani&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2D1" alt="Top languages"/>
 
-<br><br>
-
-<img src="https://img.shields.io/badge/Burp%20Suite-FF6C37?style=flat-square&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP%20ZAP-000000?style=flat-square&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLmap-4B0082?style=flat-square&logo=sqlite&logoColor=white"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=Shreyaskalyani&theme=tokyonight&hide_border=true&background=0D1117&ring=00C2D1&fire=00C2D1&currStreakLabel=00C2D1" alt="GitHub contribution streak"/>
 
 </div>
 
-**Focus areas:** Web & Network Security · Vulnerability Assessment · Threat Intelligence & Incident Response · SIEM & Log Forensics · MITRE ATT&CK Framework · OSINT · Red Team Operations
+## Contribution Activity
 
-<br>
+<div align="center">
 
-## Projects
+<img src="https://github.com/Shreyaskalyani/Shreyaskalyani/blob/main/acrade-contributions.svg" width="100%" alt="GitHub contribution arcade"/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [XSS-Hunter](https://github.com/Shreyaskalyani/XSS-Hunter)
-AI-powered XSS vulnerability scanner with a multi-agent architecture. Detects reflected, stored, and DOM-based XSS.
-
-`Python` `AI Agents` `Web Security`
-
-</td>
-<td width="50%" valign="top">
-
-### [SQLProbe](https://github.com/Shreyaskalyani/SQLProbe)
-Advanced SQL injection scanner with WAF detection, auto-parameter discovery, header/cookie testing, and 87+ payloads.
-
-`Python` `Automation` `Pentest`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" colspan="2">
-
-### [Website-Profile](https://github.com/Shreyaskalyani/Website-Profile)
-Personal portfolio site.
-
-`TypeScript`
-
-</td>
-</tr>
-</table>
-
-<br>
-
-
-<br>
+</div>
 
 ## Let's Connect
 
-I'm open to bug bounty collaborations, CTF teams, and security-focused roles. Feel free to reach out.
-
-<p align="center">
-  <a href="mailto:shreyaskalyani53@gmail.com"><img src="https://img.shields.io/badge/Send%20a%20Message-2C5F7C?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/shreyas-kalyani-cybersecurity"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-2C5F7C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
-<br>
+I'm open to connecting with developers, security researchers, and builders interested in cybersecurity, AI, and open-source software.
 
 <div align="center">
 
-<a href="https://abozanona.github.io/pacman-contribution-graph/"><img src="https://github.com/Shreyaskalyani/ShreyasKalyani/blob/main/acrade-contributions.svg" /></a>
+<a href="https://shreyaskalyaniprofile.netlify.app"><img src="https://img.shields.io/badge/Visit%20My%20Portfolio-00C2D1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shreyas-kalyani-cybersecurity"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:shreyaskalyani53@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-</div>
+<br/><br/>
 
-<p align="center"><sub>A quick break for anyone browsing this profile — a live, playable game built on the same idea as a GitHub contribution graph.</sub></p>
-
-<br>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Shreyaskalyani&label=Profile%20Views&color=2C5F7C&style=flat-square" />
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:2c5f7c&height=120&section=footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2D1,100:07111F&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
