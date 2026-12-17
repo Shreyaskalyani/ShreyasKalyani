@@ -97,7 +97,7 @@ I'm Shreyas Kalyani, a technology enthusiast and developer focused on **cybersec
 
 </div>
 
-## Contribution Activity
+## GitHub Contribution Arcade
 
 <div align="center">
 
